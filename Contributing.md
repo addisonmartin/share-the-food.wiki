@@ -2,7 +2,7 @@ Contributions are welcomed, and needed! All contributions must be submitted thro
 
 ## Issues
 
-Issues and their details and status can be tracked on [the project board.](https://github.com/addisonmartin/share-the-food/projects/1)
+Issues and their details and status can be tracked via [the project board.](https://github.com/addisonmartin/share-the-food/projects/1)
 
 ## Contributors
 
