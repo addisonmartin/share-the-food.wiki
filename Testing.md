@@ -1,5 +1,3 @@
-## Testing
-
 ### Running the Tests
 
 Navigate into the project's root folder.
