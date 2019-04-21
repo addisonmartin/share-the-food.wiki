@@ -1,13 +1,13 @@
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on the production environment.
 
-### Prerequisites
+## Prerequisites
 
 You will need:
 * Git.
 * Ruby, or a Ruby language version manager such as rbenv.
 * Ruby on Rails.
 
-### Cloning the Project
+## Cloning the Project
 
 First, clone the repository onto your local machine.
 
