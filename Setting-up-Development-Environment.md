@@ -53,7 +53,7 @@ Seed some sample data into the newly created database.
 bundle exec rake db:seed
 ```
 
-### Launching the Server
+## Launching the Server
 
 Navigate into the project's root folder.
 
