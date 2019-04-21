@@ -1,4 +1,4 @@
-### Running the Tests
+## Running the Tests
 
 Navigate into the project's root folder.
 
@@ -18,6 +18,6 @@ Run the system, i.e. feature, tests.
 rails test:system
 ```
 
-### Continuous Integration
+## Continuous Integration
 
 Each commit and pull request has all tests automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch, make your changes, then create a pull request into master. Only once all tests have passed can the pull request be merged.
