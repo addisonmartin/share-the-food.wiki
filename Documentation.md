@@ -5,7 +5,7 @@ An entity-model relationship diagram (erd) can be automatically generated from t
 bundle exec erd
 ```
 
-## Annotate Schema Info onto Source Files
+## Annotate Schema Information into Source Files
 Information about the current database schema can be automatically added as comments to the top of relevant source files. 
 
 Navigate to the project's root folder.
