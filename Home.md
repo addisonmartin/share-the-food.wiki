@@ -2,8 +2,8 @@ Share the Food is a web app that aims to connect those who want food, with those
 ***
 **Table of Contents**
 * [Setting up Development Environment](https://github.com/addisonmartin/share-the-food/wiki/Setting-up-Development-Environment)
-* [Testing](Testing)
-* [Deployment](Deployment)
-* [Built Using](Built-Using)
-* [Contributing](Contributing)
-* [License](License)
+* [Testing](https://github.com/addisonmartin/share-the-food/wiki/Testing)
+* [Deployment](https://github.com/addisonmartin/share-the-food/wiki/Deployment)
+* [Built Using](https://github.com/addisonmartin/share-the-food/wiki/Built-Using)
+* [Contributing](https://github.com/addisonmartin/share-the-food/wiki/Contributing)
+* [License](https://github.com/addisonmartin/share-the-food/wiki/License)
