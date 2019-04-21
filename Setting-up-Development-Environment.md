@@ -1,5 +1,3 @@
-## Setting up Development Environment
-
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on the production environment.
 
 ### Prerequisites
