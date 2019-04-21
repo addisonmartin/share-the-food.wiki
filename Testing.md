@@ -20,4 +20,4 @@ rails test:system
 
 ### Continuous Integration
 
-Continuous integration is performed by Travis CI. [It can be found here.](https://travis-ci.org/addisonmartin/share-the-food)
+Each commit and pull request has all tests automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch a pull request into master. Only once all tests have passed can the changes be merged into master.
