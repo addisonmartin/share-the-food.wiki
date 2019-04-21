@@ -1,1 +1,23 @@
 This project is deployed on a Heroku dyno. Deployment happens after each push to the master branch, where the Travis CI tests also all passed. As such, branch protections have been setup for master. There is no need to manually deploy to Heroku. Simply checkout a new branch, make your changes, and submit a pull request into master. If all tests pass and your changes are approved, then your changes will be deployed.
+
+## Reseting the Database
+
+When first deploying to Heroku, or when making database schema changes, you may need to drop and recreate the database.
+
+Reset the database
+
+```
+heroku pg:reset
+```
+
+Migrate the database schema.
+
+```
+heroku run bundle exec rake db:migrate
+```
+
+Seed the database with sample data.
+
+```
+heroku run bundle exec rake db:seed
+```
