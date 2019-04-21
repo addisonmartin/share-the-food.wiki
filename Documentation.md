@@ -1,5 +1,5 @@
 ## Project Board
-Issues and their details and status can be tracked on the [project board.]()
+Issues and their details and status can be tracked on the [project board.](https://github.com/addisonmartin/share-the-food/projects/1)
 
 ## Entity Model Diagram
 An entity-model relationship diagram (erd) can be automatically generated from the database schema files, and output as a pdf.
