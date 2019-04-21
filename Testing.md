@@ -12,7 +12,7 @@ Run the tests.
 rails test
 ```
 
-Run the system, ie feature, tests.
+Run the system, i.e. feature, tests.
 
 ```
 rails test:system
