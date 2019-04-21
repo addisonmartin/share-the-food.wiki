@@ -6,10 +6,16 @@ Navigate into the project's root folder.
 cd share-the-food/
 ```
 
-Run all the tests.
+Run the tests.
 
 ```
 rails test
+```
+
+Run the system, ie feature, tests.
+
+```
+rails test:system
 ```
 
 ### Continuous Integration
