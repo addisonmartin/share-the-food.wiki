@@ -1,13 +1,48 @@
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on the production environment.
 
-## Prerequisites
+# Prerequisites
 
 You will need:
 * Git.
 * Ruby, or a Ruby language version manager such as rbenv.
 * Ruby on Rails.
+* PostgreSQL.
 
-## Cloning the Project
+Optional
+* Heroku Command Line Interface, for production configuration, etc.
+
+# Installation
+
+## Git
+
+Make sure git is installed on your local development machine.
+(If it's not, install it now.)[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git]
+
+## Ruby
+
+(Install the appropriate version of the Ruby language on your local development machine.)[https://www.ruby-lang.org/en/documentation/installation/]
+
+(Optionally, install rbenv (or another such Ruby language manager), if you need multiple Ruby versions installed.)[https://www.ruby-lang.org/en/documentation/installation/#managers]
+
+## Ruby on Rails
+
+(Install the Ruby on Rails framework using the built-in Ruby package manager.)[https://guides.rubyonrails.org/v5.0/getting_started.html#installing-rails]
+Run the following command:
+
+```
+gem install rails
+```
+
+## PostgreSQL
+
+Make sure PostgreSQL is installed on your local development machine.
+(If it's not, install it now.)[https://www.postgresql.org/download/]
+
+## Heroku (Optional)
+
+(Optionally, if you would like to configure production server or deployment settings, install the Heroku CLI.)[https://devcenter.heroku.com/articles/heroku-cli]
+
+# Cloning the Project
 
 First, clone the repository onto your local machine.
 
@@ -21,15 +56,15 @@ Navigate into the project's root folder.
 cd share-the-food/
 ```
 
-Next, checkout a branch other than master, as it is protected.
+Next, checkout a branch other than master, as you cannot push into master.
 
 ```
 git checkout development
 ```
 
-## Installation
+# Project Dependencies and Database
 
-Install all the project's dependencies (Rubygems) using Bundler.
+Install all the project's dependencies using Rail's built-in package manager.
 
 ```
 bundle install
@@ -53,7 +88,7 @@ Seed some sample data into the newly created database.
 bundle exec rake db:seed
 ```
 
-## Launching the Server
+# Launching the Server
 
 Navigate into the project's root folder.
 
