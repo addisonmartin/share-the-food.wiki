@@ -6,4 +6,4 @@
 * [Documentation](https://github.com/addisonmartin/share-the-food/wiki/Documentation)
 * [Contributing](https://github.com/addisonmartin/share-the-food/wiki/Contributing)
 * [License](https://github.com/addisonmartin/share-the-food/wiki/License)
-* [Built Using](https://github.com/addisonmartin/share-the-food/wiki/Built-Using)
+* [Built With](https://github.com/addisonmartin/share-the-food/wiki/Built-With)
