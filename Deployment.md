@@ -13,10 +13,24 @@ Error: Missing required flag:
 -a, --app APP  app to run command against
 ```
 Simply append
+
 ```
 --app share-the-food
 ```
 to each of your commands.
+
+## Viewing the Logs
+
+Run the command
+
+```
+heroku logs
+```
+or for a continuous view of the logs,
+
+```
+heroku logs --tail
+``` 
 
 ## Resetting the Database
 
