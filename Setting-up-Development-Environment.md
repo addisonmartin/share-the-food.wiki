@@ -1,4 +1,4 @@
-These instructions will get you a local copy of the project up and running on your local development machine. Other sections include instructions for things like testing and deploying.
+These instructions will get you a local copy of the project up and running on your local development machine. See the (table of contents)[], for instructions on testing or deployment.
 
 # Prerequisites
 
