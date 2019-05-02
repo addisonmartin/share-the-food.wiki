@@ -1,3 +1,6 @@
+## The Wiki
+[Main Wiki Page](https:/github.com/addisonmartin/share-the-food/wiki)
+
 ## Project Board
 Issues and their details and status can be tracked on the [project board.](https://github.com/addisonmartin/share-the-food/projects/1)
 
