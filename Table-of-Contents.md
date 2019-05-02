@@ -1,5 +1,5 @@
 * [Home](https://github.com/addisonmartin/share-the-food/wiki)
-* [About](https://github.com/addisonmartin/share-the-food/wiki/About)
+* [About _Share the Food_](https://github.com/addisonmartin/share-the-food/wiki/About)
 * [Setting up Development Environment](https://github.com/addisonmartin/share-the-food/wiki/Setting-up-Development-Environment)
 * [Testing](https://github.com/addisonmartin/share-the-food/wiki/Testing)
 * [Deployment](https://github.com/addisonmartin/share-the-food/wiki/Deployment)
