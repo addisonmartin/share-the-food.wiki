@@ -1,4 +1,3 @@
-# Table of Contents
 * [Setting up Development Environment](https://github.com/addisonmartin/share-the-food/wiki/Setting-up-Development-Environment)
 * [Testing](https://github.com/addisonmartin/share-the-food/wiki/Testing)
 * [Deployment](https://github.com/addisonmartin/share-the-food/wiki/Deployment)
