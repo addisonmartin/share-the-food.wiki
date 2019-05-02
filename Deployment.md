@@ -7,6 +7,17 @@ This project is deployed on a Heroku dyno. Deployment happens after each push to
 heroku run bash
 ```
 
+Note, if you get the error:
+'''
+Error: Missing required flag:
+-a, --app APP  app to run command against
+'''
+Simply append
+'''
+--app share-the-food
+'''
+to each of your commands.
+
 ## Resetting the Database
 
 When first deploying to Heroku, or when making database schema changes, you may need to drop and recreate the database.
