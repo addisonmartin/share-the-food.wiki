@@ -12,12 +12,11 @@ Note, if you get the error:
 Error: Missing required flag:
 -a, --app APP  app to run command against
 ```
-Simply append
+Run the following command from the project's root directory:
 
 ```
---app share-the-food
+heroku git:remote --app share-the-food
 ```
-to each of your commands.
 
 ## Viewing the Logs
 
