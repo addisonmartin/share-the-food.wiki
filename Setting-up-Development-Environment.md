@@ -1,4 +1,4 @@
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on the production environment.
+These instructions will get you a local copy of the project up and running on your local development machine. Other sections include instructions for things like testing and deploying.
 
 # Prerequisites
 
