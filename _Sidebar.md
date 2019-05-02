@@ -8,8 +8,10 @@
 
 [Documentation](Documentation)
 
-[Built Using](Built-Using)
-
 [Contributing](Contributing)
 
 [License](License)
+
+[Frequently Asked Questions](Frequently-Asked-Questions)
+
+[Built Using](Built-Using)
