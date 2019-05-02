@@ -1,4 +1,4 @@
-These instructions will get you a local copy of the project up and running on your local development machine. See the (table of contents)[https://github.com/addisonmartin/share-the-food/wiki/Table-of-Contents], for instructions on testing or deployment.
+These instructions will get you a local copy of the project up and running on your local development machine. See the [table of contents](https://github.com/addisonmartin/share-the-food/wiki/Table-of-Contents), for instructions on testing or deployment.
 
 # Prerequisites
 
@@ -16,18 +16,18 @@ Optional
 ## Git
 
 Make sure git is installed on your local development machine.
-(If it's not, install it now.)[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git]
+[If it's not, install it now.](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ## Ruby
 
-(Install the appropriate version of the Ruby language on your local development machine.)[https://www.ruby-lang.org/en/documentation/installation/]
+[Install the appropriate version of the Ruby language on your local development machine.](https://www.ruby-lang.org/en/documentation/installation/)
 
-(Optionally, install rbenv (or another such Ruby language manager), if you need multiple Ruby versions installed.)[https://www.ruby-lang.org/en/documentation/installation/#managers]
+[Optionally, install rbenv (or another such Ruby language manager), if you need multiple Ruby versions installed.](https://www.ruby-lang.org/en/documentation/installation/#managers)
 
 ## Ruby on Rails
 
-(Install the Ruby on Rails framework using the built-in Ruby package manager.)[https://guides.rubyonrails.org/v5.0/getting_started.html#installing-rails]
-Run the following command:
+[Install the Ruby on Rails framework using the built-in Ruby package manager.](https://guides.rubyonrails.org/v5.0/getting_started.html#installing-rails)
+Simply run the following command:
 
 ```
 gem install rails
