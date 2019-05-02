@@ -1,4 +1,4 @@
-## The Wiki
+## Project Wiki
 [Main Wiki Page](https://github.com/addisonmartin/share-the-food/wiki)
 
 ## Project Board
