@@ -26,7 +26,7 @@ Run the command
 ```
 heroku logs
 ```
-or for a continuous view of the logs,
+or, for a continuous view of the logs
 
 ```
 heroku logs --tail
