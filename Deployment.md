@@ -8,14 +8,14 @@ heroku run bash
 ```
 
 Note, if you get the error:
-'''
+```
 Error: Missing required flag:
 -a, --app APP  app to run command against
-'''
+```
 Simply append
-'''
+```
 --app share-the-food
-'''
+```
 to each of your commands.
 
 ## Resetting the Database
