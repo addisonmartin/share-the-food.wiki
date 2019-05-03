@@ -1,1 +1,31 @@
-Config
+The section will give an overview of the various project configuration files, and what they are each used for.
+
+# Ruby Version
+
+The project's Ruby version is specified in share-the-food/.ruby-version. Most Ruby language managers will search for and use that file by default.
+
+# Environment Variables
+
+share-the-food/.env
+
+# Project Dependencies
+
+share-the-food/Gemfile
+
+# Database
+
+## PostgreSQL
+
+share-the-food/config/database.yml
+
+## Active Storage (Images)
+
+# Travis CI
+
+share-the-food/.travis.yml
+
+# Heroku (Procfile)
+
+share-the-food/Procfile
+
+Whatever is in the config/environments/* files...
