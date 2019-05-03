@@ -29,3 +29,7 @@ share-the-food/.travis.yml
 share-the-food/Procfile
 
 Whatever is in the config/environments/* files...
+
+# Sonarqube
+
+share-the-food/sonar-project.properties
