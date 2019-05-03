@@ -22,6 +22,7 @@ rails test:system
 
 # Static Code Analyzer
 
+## Rubocop
 Navigate to the project's root folder.
 
 ```
@@ -39,6 +40,10 @@ Rubocop can automatically fix many of the issues it detects.
 ```
 rubocop -a
 ```
+
+## Sonarqube
+
+A sonarqube analysis is automatically performed by Travis CI.
 
 # Continuous Integration
 
