@@ -24,6 +24,8 @@ Make sure git is installed on your local development machine.
 
 [Optionally, install rbenv (or another such Ruby language manager), if you need multiple Ruby versions installed.](https://www.ruby-lang.org/en/documentation/installation/#managers)
 
+Note the project's specified Ruby version is located at share-the-food/.rbversion. Rbenv and others will automatically look for and use that file.
+
 ## Ruby on Rails
 
 [Install the Ruby on Rails framework using the built-in Ruby package manager.](https://guides.rubyonrails.org/v5.0/getting_started.html#installing-rails)
