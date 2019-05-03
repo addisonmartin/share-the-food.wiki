@@ -34,6 +34,10 @@ share-the-food/Procfile
 
 Whatever is in the config/environments/* files...
 
+# Rubocop
+
+share-the-food/.rubocop.yml
+
 # Sonarqube
 
 share-the-food/sonar-project.properties
