@@ -7,6 +7,9 @@ This section provides links to the various project planning tools. Additionally,
 Issues and their details and status can be tracked on the [project board.](https://github.com/addisonmartin/share-the-food/projects/1)
 
 # Entity Model Diagram
+## Current Diagram
+
+## Creating a new Diagram
 An entity-model relationship diagram (erd) can be automatically generated from the database schema files, and output as a pdf. 
 
 Navigate to the project's root folder.
