@@ -56,7 +56,7 @@ Navigate into the project's root folder.
 cd share-the-food/
 ```
 
-Next, checkout a branch other than master, as you cannot push into master.
+Next, checkout a branch other than master, as no one can push directly into master.
 
 ```
 git checkout development
