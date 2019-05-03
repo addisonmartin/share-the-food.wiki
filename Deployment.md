@@ -1,8 +1,11 @@
-This project is deployed on a Heroku dyno. Deployment happens after each push to the master branch, where the Travis CI tests also all passed. As such, branch protections have been setup for master. There is no need to manually deploy to Heroku. Simply checkout a new branch, make your changes, and submit a pull request into master. If all tests pass and your changes are approved, then your changes will be deployed.
+Make sure you have setup your development environment first, and installed the Heroku CLI. See [the table of contents](https://github.com/addisonmartin/share-the-food/wiki/Table-of-Contents).
+
+# Overview
+This project is deployed on a Heroku dyno. Deployment happens after each push to the master branch, where the Travis CI tests also all passed. As such, branch protections have been setup for master (no one can push directly to master). Instead, checkout a new branch, make your changes, and submit a pull request into master. If all tests pass and your changes are approved, then your pull request will be approved. Then it will automatically deploy to Heroku, if the tests all pass.
 
 [The Heroku dashboard.](https://dashboard.heroku.com/apps/share-the-food)
 
-## Connecting to the Heroku Server
+# Connecting to the Heroku Server
 ```
 heroku run bash
 ```
@@ -18,7 +21,7 @@ Run the following command from the project's root directory:
 heroku git:remote --app share-the-food
 ```
 
-## Viewing the Logs
+# Viewing the Logs
 
 Run the command
 
@@ -31,7 +34,7 @@ or, for a continuous view of the logs
 heroku logs --tail
 ``` 
 
-## Resetting the Database
+# Resetting the Database
 
 When first deploying to Heroku, or when making database schema changes, you may need to drop and recreate the database.
 
