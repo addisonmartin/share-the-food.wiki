@@ -8,7 +8,7 @@ Navigate into the project's root folder.
 cd share-the-food/
 ```
 
-Run the tests.
+Run the unit tests.
 
 ```
 rails test
