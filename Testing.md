@@ -1,3 +1,5 @@
+This section will show you how to run all the system tests, as well as how to add new tests.
+
 ## Running the Tests
 
 Navigate into the project's root folder.
