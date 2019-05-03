@@ -27,7 +27,7 @@ Make sure git is installed on your local development machine.
 ## Ruby on Rails
 
 [Install the Ruby on Rails framework using the built-in Ruby package manager.](https://guides.rubyonrails.org/v5.0/getting_started.html#installing-rails)
-Simply run the following command:
+Simply run the following command once Ruby is installed:
 
 ```
 gem install rails
