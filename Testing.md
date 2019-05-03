@@ -1,6 +1,6 @@
 This section will show you how to run all the system tests, as well as how to add new tests.
 
-## Running the Tests
+# Running the Tests
 
 Navigate into the project's root folder.
 
@@ -20,6 +20,19 @@ Run the system, i.e. feature, tests.
 rails test:system
 ```
 
-## Continuous Integration
+# Continuous Integration
 
-Each commit and pull request has all tests automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch, make your changes, then create a pull request into master. Only once all tests have passed can the pull request be merged.
+Each commit and pull request has all tests automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch, make your changes, then create a pull request into master. Only once all tests have passed (and someone else has reviewed the code) can the pull request be merged.
+
+# Adding New Tests
+
+Tests are located in share-the-food/test.
+
+Test data are stored in fixtures at test/fixtures. Each file is split per model.
+
+Unit tests are located in /test/models/*. Each file is split per model.
+
+Feature tests are located in /test/system/*. Each file is a different page of the website. Multiple features are stored per file.
+
+Tests for controllers, helpers, mailers, and integration tests can also be added (they currently don't have any tests written) in test/controllers/*, test/helpers/*, test/mailers/*, and test/integration/*.
+
