@@ -24,6 +24,10 @@ share-the-food/config/database.yml
 
 share-the-food/.travis.yml
 
+# Web Server (Puma)
+
+share-the-food/config/puma.rb
+
 # Heroku (Procfile)
 
 share-the-food/Procfile
