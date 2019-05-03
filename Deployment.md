@@ -34,6 +34,10 @@ or, for a continuous view of the logs
 heroku logs --tail
 ``` 
 
+# Analytics
+
+Website analytics are captured by Google Analytics.
+
 # Resetting the Database
 
 When first deploying to Heroku, or when making database schema changes, you may need to drop and recreate the database.
