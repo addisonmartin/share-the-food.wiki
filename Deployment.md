@@ -57,5 +57,6 @@ heroku run bundle exec rake db:seed
 ```
 
 # Releases
-Releases are tagged in the Github repository.
+[Releases are tagged in the Github repository here.](https://github.com/addisonmartin/share-the-food/releases)
+
 Releases are numbered according to x.y.z, where x: major release, y: minor release, z: bug fix, etc. 
