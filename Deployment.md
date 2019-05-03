@@ -38,7 +38,7 @@ heroku logs --tail
 
 When first deploying to Heroku, or when making database schema changes, you may need to drop and recreate the database.
 
-Reset the database
+Reset the Heroku database
 
 ```
 heroku pg:reset
