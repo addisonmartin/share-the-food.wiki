@@ -40,7 +40,7 @@ Make sure PostgreSQL is installed on your local development machine.
 
 ## Heroku (Optional)
 
-(Optionally, if you would like to configure production server or deployment settings, install the Heroku CLI.)[https://devcenter.heroku.com/articles/heroku-cli]
+[Optionally, if you would like to configure production server or deployment settings, install the Heroku CLI.](https://devcenter.heroku.com/articles/heroku-cli)
 
 # Cloning the Project
 
