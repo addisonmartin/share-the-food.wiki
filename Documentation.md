@@ -7,7 +7,7 @@ This section provides links to the various project planning tools. Additionally,
 Issues and their details and status can be tracked on the [project board.](https://github.com/addisonmartin/share-the-food/projects/1)
 
 # Entity Model Diagram
-An entity-model relationship diagram (erd) can be automatically generated from the database schema files, and output as a pdf. By default it outputs to share-the-food/erd.pdf. Previous and current erds are stored in share-the-food/docs.
+An entity-model relationship diagram (erd) can be automatically generated from the database schema files, and output as a pdf. 
 
 Navigate to the project's root folder.
 
@@ -20,6 +20,8 @@ Generate the diagram.
 ```
 bundle exec erd
 ```
+
+By default it outputs to share-the-food/erd.pdf. Previous and current erds are stored in share-the-food/docs.
 
 # Annotate Schema Information into Source Files
 Information about the current database schema can be automatically added as comments to the top of relevant source files. 
