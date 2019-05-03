@@ -1,4 +1,4 @@
-[Make sure you have setup your development environment first, and installed the Heroku CLI.](https://github.com/addisonmartin/share-the-food/wiki/Setting-up-Development-Envionment)
+[Make sure you have setup your development environment first, and installed the Heroku CLI.](https://github.com/addisonmartin/share-the-food/wiki/Setting-up-Development-Environment)
 
 # Overview
 This project is deployed on a Heroku dyno. Deployment happens after each push to the master branch, where the Travis CI tests also all passed. As such, branch protections have been setup for master (no one can push directly to master). Instead, checkout a new branch, make your changes, and submit a pull request into master. If all tests pass and your changes are approved, then your pull request will be approved. Then it will automatically deploy to Heroku, if the tests all pass.
