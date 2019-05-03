@@ -1,4 +1,4 @@
-This section will show you how to run all the system tests, as well as how to add new tests. See the table of contents for setting up your development environment first.
+This section will show you how to run all the system tests, as well as how to add new tests. See [the table of contents](https://github.com/addisonmartin/share-the-food/wiki/Table-of-Contents), for setting up your development environment first.
 
 # Running the Tests
 
