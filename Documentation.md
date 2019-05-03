@@ -8,6 +8,7 @@ Issues and their details and status can be tracked on the [project board.](https
 
 # Entity Model Diagram
 ## Current Diagram
+![Current ERD](https://github.com/addisonmartin/share-the-food/blob/master/docs/erd.pdf)
 
 ## Creating a new Diagram
 An entity-model relationship diagram (erd) can be automatically generated from the database schema files, and output as a pdf. 
