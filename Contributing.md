@@ -4,6 +4,12 @@ Contributions are welcomed, and needed! All contributions must be submitted thro
 
 Issues and their details and status can be tracked via [the project board.](https://github.com/addisonmartin/share-the-food/projects/1)
 
+# Requirements
+
+* Pass all CI tests.
+* Pass Rubocop Ruby Style and Static Analysis
+* Have your changes reviewed by another contributor.
+
 # Contributors
 
 See the list of [project contributors.](https://github.com/addisonmartin/share-the-food/contributors)
