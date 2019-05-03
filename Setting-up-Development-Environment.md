@@ -9,7 +9,7 @@ You will need:
 * PostgreSQL.
 
 Optional
-* Heroku Command Line Interface, for production configuration, etc.
+* Heroku Command Line Interface, for production configuration, deployment, etc.
 
 # Installation
 
