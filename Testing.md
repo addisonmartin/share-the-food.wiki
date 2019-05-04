@@ -43,7 +43,7 @@ rubocop -a
 
 ## Sonarqube
 
-A sonarqube analysis is automatically performed by Travis CI.
+A sonarqube analysis is automatically performed by Travis CI. [Visit the dashboard.](https://sonarcloud.io/dashboard?id=addisonmartin_share-the-food)
 
 # Continuous Integration
 
