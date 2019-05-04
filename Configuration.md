@@ -4,6 +4,10 @@ The section will give an overview of the various project configuration files, an
 
 The project's Ruby version is specified in share-the-food/.ruby-version. Most Ruby language managers will search for and use that file by default.
 
+# Environment
+
+share-the-food/config/environments/*
+
 # Environment Variables
 
 share-the-food/.env
@@ -19,6 +23,10 @@ share-the-food/Gemfile
 share-the-food/config/database.yml
 
 ## Active Storage (Images)
+
+# Routes
+
+share-the-food/config/routes.rb
 
 # Travis CI
 
