@@ -47,7 +47,7 @@ A sonarqube analysis is automatically performed by Travis CI. [Visit the dashboa
 
 # Continuous Integration
 
-Each commit and pull request has all tests automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch, make your changes, then create a pull request into master. Only once all tests have passed (and someone else has reviewed the code) can the pull request be merged.
+Each commit and pull request has all tests and a style check automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch, make your changes, then create a pull request into master. Only once all tests have passed (and someone else has reviewed the code) can the pull request be merged.
 
 # Adding New Tests
 
