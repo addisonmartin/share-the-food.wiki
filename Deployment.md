@@ -36,7 +36,7 @@ heroku logs --tail
 
 # Analytics
 
-Website analytics are captured by Google Analytics.
+[Website analytics are captured by Google Analytics](https://analytics.google.com/analytics/web/#/report-home/a139559800w200373423p194617633)
 
 # Resetting the Database
 
