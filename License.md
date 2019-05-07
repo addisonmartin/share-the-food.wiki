@@ -1,5 +1,7 @@
 This project is licensed under the GNU GPL v3 License - see the [LICENSE](https://github.com/addisonmartin/share-the-food/blob/master/LICENSE) file for further details.
 
+[**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
+
 ***
 
 # GNU GENERAL PUBLIC LICENSE
