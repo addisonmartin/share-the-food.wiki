@@ -1,5 +1,7 @@
 These instructions will get you a local copy of the project up and running on your local development machine. See the [table of contents](https://github.com/addisonmartin/share-the-food/wiki/Table-of-Contents), for instructions on testing or deployment.
 
+[**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
+
 # Prerequisites
 
 You will need:
