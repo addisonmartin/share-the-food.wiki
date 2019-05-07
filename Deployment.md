@@ -1,5 +1,7 @@
 [Make sure you have setup your development environment first, and installed the Heroku CLI.](https://github.com/addisonmartin/share-the-food/wiki/Setting-up-Development-Environment#heroku-optional)
 
+[**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
+
 # Overview
 [The Heroku dashboard.](https://dashboard.heroku.com/apps/share-the-food)
 
