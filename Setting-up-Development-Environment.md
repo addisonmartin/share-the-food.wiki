@@ -50,7 +50,7 @@ Make sure PostgreSQL is installed on your local development machine.
 Start a PostgreSQL server on your local development machine.
 
 ```
-postgres -D /usr/local/var/postgres
+service postgresql start
 ```
 
 ## Heroku (Optional)
