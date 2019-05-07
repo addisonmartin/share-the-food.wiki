@@ -1,5 +1,7 @@
 The section will give an overview of the various project configuration files, and what they are each used for.
 
+[**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
+
 # Ruby Version
 
 The project's Ruby version is specified in share-the-food/.ruby-version. Most Ruby language managers will search for and use that file by default.
