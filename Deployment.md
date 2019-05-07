@@ -62,6 +62,13 @@ Seed the database with sample data.
 heroku run bundle exec rake db:seed
 ```
 
+# Checking the Health of Database
+You can run a diagnostic test on the production database.
+
+```
+heroku pg:diagnose
+```
+
 # Releases
 [Releases are tagged in the Github repository here.](https://github.com/addisonmartin/share-the-food/releases)
 
