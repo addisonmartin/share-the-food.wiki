@@ -1,4 +1,4 @@
-The section will give an overview of the various project configuration files, and what they are each used for.
+The section gives an overview of the various project configuration files, and what they are each used for.
 
 [**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
 
