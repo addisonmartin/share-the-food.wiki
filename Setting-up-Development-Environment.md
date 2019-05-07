@@ -47,6 +47,12 @@ gem install rails
 Make sure PostgreSQL is installed on your local development machine.
 [If it's not, install it now.](https://www.postgresql.org/download/)
 
+Start a PostgreSQL server on your local development machine.
+
+```
+postgres -D /usr/local/var/postgres
+```
+
 ## Heroku (Optional)
 
 [Optionally, if you would like to configure production server or deployment settings, install the Heroku CLI.](https://devcenter.heroku.com/articles/heroku-cli)
