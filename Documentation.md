@@ -1,5 +1,7 @@
 This section provides links to the various project planning tools. Additionally, an overview of the various automatic documentation tools and how to use them can be found below.
 
+[**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
+
 # Project Wiki
 [Main Wiki Page](https://github.com/addisonmartin/share-the-food/wiki)
 
