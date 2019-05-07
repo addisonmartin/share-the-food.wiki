@@ -1,3 +1,5 @@
+[**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
+
 * [Home](https://github.com/addisonmartin/share-the-food/wiki)
 * [About _Share the Food_](https://github.com/addisonmartin/share-the-food/wiki/About)
 * [Setting up Development Environment](https://github.com/addisonmartin/share-the-food/wiki/Setting-up-Development-Environment)
