@@ -20,17 +20,17 @@ Make sure git is installed on your local development machine.
 
 ## Ruby
 
-[Install rbenv (or another similar Ruby version manager).](https://www.ruby-lang.org/en/documentation/installation/#managers) 
+[Install rvm (or another similar Ruby language version manager).](https://www.ruby-lang.org/en/documentation/installation/#managers) 
 
-The project's specified Ruby version is located in the file share-the-food/.ruby-version. Rbenv and most other version managers will automatically look for that file and use the version it specifies.
+The project's specified Ruby version is located in the file share-the-food/.ruby-version. Rvm and most other version managers will automatically look for that file and use the version it specifies.
 
 If you need to manually install and use a Ruby version, run the following commands.
 
 ```
-rbenv install 2.6
+rvm install 2.6
 ```
 ```
-rbenv use 2.6
+rvm use 2.6
 ```
 
 ## Ruby on Rails
