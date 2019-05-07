@@ -2,6 +2,16 @@ This section will show you how to run all the system tests, as well as how to ad
 
 [**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
 
+# Debugging with the Rails Console
+
+Using the rails console, you can interact directly with the app, even when its not running.
+
+```
+rails console
+```
+
+[See this link for some tips and tricks.](https://pragmaticstudio.com/tutorials/rails-console-shortcuts-tips-tricks)
+
 # Running the Tests
 
 Navigate into the project's root folder.
