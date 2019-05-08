@@ -30,6 +30,8 @@ share-the-food/config/database.yml
 
 share-the-food/config/routes.rb
 
+rails routes
+
 # Travis CI
 
 share-the-food/.travis.yml
