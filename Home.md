@@ -12,4 +12,5 @@ Dashboards:
 * [Google Web Analytics Dashboard](https://analytics.google.com/analytics/web/#/report-home/a139559800w200373423p194617633)
 * [Cloudinary Console](https://cloudinary.com/console)
 * [Heroku Dashboard](https://dashboard.heroku.com/apps/share-the-food)
+* [LogDNA Realtime Logging](https://app.logdna.com)
 
