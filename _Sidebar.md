@@ -12,6 +12,8 @@
 
 [Documentation](Documentation)
 
+[Security](Security)
+
 [Contributing](Contributing)
 
 [License](License)
