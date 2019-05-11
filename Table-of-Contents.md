@@ -7,6 +7,7 @@
 * [Testing](https://github.com/addisonmartin/share-the-food/wiki/Testing)
 * [Deployment](https://github.com/addisonmartin/share-the-food/wiki/Deployment)
 * [Documentation](https://github.com/addisonmartin/share-the-food/wiki/Documentation)
+* [Security](https://github.com/addisonmartin/share-the-food/wiki/Security)
 * [Contributing](https://github.com/addisonmartin/share-the-food/wiki/Contributing)
 * [License](https://github.com/addisonmartin/share-the-food/wiki/License)
 * [Built With](https://github.com/addisonmartin/share-the-food/wiki/Built-With)
