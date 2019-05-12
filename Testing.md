@@ -59,6 +59,22 @@ rubocop -a
 
 A sonarqube analysis is automatically performed by Travis CI. [Visit the dashboard.](https://sonarcloud.io/dashboard?id=addisonmartin_share-the-food)
 
+## Rubycritic
+
+Navigate to the project's root folder.
+
+```
+cd share-the-food/
+```
+
+Run the Ruby static code analyzer.
+
+```
+rubycritic
+```
+
+The results will open in a web browser.
+
 ## Rails Best Practices Gem
 
 Navigate to the project's root folder.
