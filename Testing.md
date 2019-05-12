@@ -75,6 +75,22 @@ rubycritic
 
 The results will open in a web browser.
 
+## Brakeman
+
+Navigate to the project's root folder.
+
+```
+cd share-the-food/
+```
+
+Run the brakeman Ruby on Rails static code analyzer.
+
+```
+brakeman
+```
+
+The results will output to the terminal.
+
 ## Rails Best Practices Gem
 
 Navigate to the project's root folder.
