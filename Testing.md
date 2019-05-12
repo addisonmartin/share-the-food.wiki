@@ -73,7 +73,7 @@ Run the Rails Best Practices static code analyzer.
 rails_best_practices -f html .
 ```
 
-The results will output in share-the-food/
+The results will output in share-the-food/rails_best_practices_output.html
 
 # Continuous Integration
 
