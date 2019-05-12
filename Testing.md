@@ -59,6 +59,22 @@ rubocop -a
 
 A sonarqube analysis is automatically performed by Travis CI. [Visit the dashboard.](https://sonarcloud.io/dashboard?id=addisonmartin_share-the-food)
 
+## Rails Best Practices Gem
+
+Navigate to the project's root folder.
+
+```
+cd share-the-food/
+```
+
+Run the Rails Best Practices static code analyzer.
+
+```
+rails_best_practices -f html .
+```
+
+The results will output in share-the-food/
+
 # Continuous Integration
 
 Each commit and pull request has all tests and a style check automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch, make your changes, then create a pull request into master. Only once all tests have passed (and someone else has reviewed the code) can the pull request be merged.
