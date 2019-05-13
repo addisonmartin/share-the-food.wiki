@@ -105,6 +105,20 @@ rails_best_practices -f html .
 
 The results will output in share-the-food/rails_best_practices_output.html
 
+## Detecting Unused/Unreachable Routes
+
+Navigate to the project's root folder.
+
+```
+cd share-the-food/
+```
+
+Run the traceroute tool. It will display any unused or unreachable routes.
+
+```
+rake traceroute
+```
+
 # Performance Test
 
 ## Fasterer
