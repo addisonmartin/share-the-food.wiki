@@ -119,7 +119,27 @@ Run the traceroute tool. It will display any unused or unreachable routes.
 rake traceroute
 ```
 
-# Performance Test
+# Performance Testing
+
+## Benchmarking
+
+Navigate to the project's root folder.
+
+```
+cd share-the-food/
+```
+
+To see the total memory used by each gem in the Gemfile, run the following command.
+
+```
+bundle exec derailed bundle:mem
+```
+
+To see memory usage over time by the application, run the following command.
+
+```
+bundle exec derailed exec perf:mem_over_time
+```
 
 ## Fasterer
 
