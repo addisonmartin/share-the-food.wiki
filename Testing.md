@@ -141,7 +141,9 @@ To see memory usage over time by the application, run the following command.
 bundle exec derailed exec perf:mem_over_time
 ```
 
-## Fasterer
+[More information and commands can be found here.](https://github.com/schneems/derailed_benchmarks)
+
+## Faster Ruby
 
 Navigate to the project's root folder.
 
@@ -151,7 +153,7 @@ cd share-the-food/
 
 Run the fasterer tool. It will output any suggests to speed up Ruby code.
 
-## Bullet
+## Faster Database Queries
 
 In development, the Bullet gem will detect any query that could be sped up and alert the developer, through the console, pop-ups, etc.
 
