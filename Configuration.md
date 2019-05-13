@@ -6,6 +6,8 @@ The section gives an overview of the various project configuration files, and wh
 
 The project's Ruby version is specified in share-the-food/.ruby-version. Most Ruby language managers will search for and use that file by default.
 
+[Current Ruby version.](https://github.com/addisonmartin/share-the-food/blob/master/.ruby-version)
+
 # Environment
 
 share-the-food/config/environments/*
