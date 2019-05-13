@@ -29,6 +29,8 @@ In the Gemfile, all versions are manually specified, exact for the minor version
 '~> X.X.0'
 ```
 
+[The latest Gem versions can be found here.](https://rubygems.org/)
+
 # Database
 
 ## PostgreSQL
