@@ -41,10 +41,10 @@ Navigate to the project's root folder.
 cd share-the-food/
 ```
 
-Run Rubocop, the analyzer.
+Run Rubocop, the analyzer. Also, require its performance analyzer.
 
 ```
-rubocop
+rubocop --require rubocop-performance
 ```
 
 Rubocop can automatically fix many of the issues it detects.
