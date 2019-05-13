@@ -11,7 +11,8 @@ The project's Ruby version is specified in share-the-food/.ruby-version. Most Ru
 # Environment
 
 Ruby on Rails runs in three different environments: development, test, and production. Specific Gems can be installed for specific versions, [see the Gemfile](https://github.com/addisonmartin/share-the-food/blob/master/Gemfile).
-share-the-food/config/environments/*
+
+Environment specific configuration is handled in share-the-food/environments/development.rb, etc.
 
 # Environment Variables
 
