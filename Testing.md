@@ -65,13 +65,13 @@ Navigate to the project's root folder.
 cd share-the-food/
 ```
 
-Run the Ruby static code analyzer.
+Run the Ruby static code analyzer. The app parameter excludes test, configuration, etc. code.
 
 ```
-rubycritic
+rubycritic app
 ```
 
-The results will open in a web browser. The configuration file can be found in the project's root folder, called .rubycritic.yml
+The results will open in a web browser.
 
 ## Brakeman
 
