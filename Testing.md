@@ -113,7 +113,7 @@ Navigate to the project's root folder.
 cd share-the-food/
 ```
 
-Run the database analyzer, to find if any indexes need to be added to any database columns.
+Run the database analyzer, to find if any indexes should be added to any database columns to increase performance.
 
 ```
 lol_dba db:find_indexes
