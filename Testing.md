@@ -71,7 +71,7 @@ Run the Ruby static code analyzer.
 rubycritic
 ```
 
-The results will open in a web browser.
+The results will open in a web browser. The configuration file can be found in the project's root folder, called .rubycritic.yml
 
 ## Brakeman
 
