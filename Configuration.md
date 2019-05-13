@@ -24,7 +24,7 @@ For Travis CI and Heroku, their web GUI is used to manually configure environmen
 
 A list of all the project's dependencies can be found in the [Gemfile](https://github.com/addisonmartin/share-the-food/blob/master/Gemfile). Dependencies are split by the environment. 
 
-In the Gemfile, all versions are manually specified. Furthermore, the latest release number is left to zero and the autoupgrade feature of bundler is used. Each dependcy is followed by its version specification of the form:
+In the Gemfile, all versions are manually specified, exact for the minor version in which case the latest version is used. This means each Gem declaration in the Gemfile is followed by a version specification of the following form:
 ```
 '~> X.X.0'
 ```
