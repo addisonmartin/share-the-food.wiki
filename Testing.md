@@ -117,6 +117,10 @@ cd share-the-food/
 
 Run the fasterer tool. It will output any suggests to speed up Ruby code.
 
+## Bullet
+
+In development, the Bullet gem will detect any query that could be sped up and alert the developer, through the console, pop-ups, etc.
+
 ## Finding Database Indexes to Speed up Performance
 
 Navigate to the project's root folder.
