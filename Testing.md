@@ -105,6 +105,20 @@ rails_best_practices -f html .
 
 The results will output in share-the-food/rails_best_practices_output.html
 
+## Finding Database Indexes to Speed up Performance
+
+Navigate to the project's root folder.
+
+```
+cd share-the-food/
+```
+
+Run the database analyzer, to find if any indexes need to be added to any database columns.
+
+```
+lol_dba db:find_indexes
+```
+
 # Continuous Integration
 
 Each commit and pull request has all tests and a style check automatically run by [Travis CI.](https://travis-ci.org/addisonmartin/share-the-food) The master branch is protected, you cannot commit directly into it. Instead, create another branch, make your changes, then create a pull request into master. Only once all tests have passed (and someone else has reviewed the code) can the pull request be merged.
