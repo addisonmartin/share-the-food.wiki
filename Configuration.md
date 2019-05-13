@@ -16,11 +16,18 @@ Environment specific configuration is handled in share-the-food/environments/dev
 
 # Environment Variables
 
-share-the-food/.env
+Certain environment variables are not stored directly in source code or files tracked by Git. Instead, the dotenv Gem is used. Environment variables are stored locally in share-the-food/.env. 
+
+For Travis CI and Heroku, their web GUI is used to manually configure environment variables.
 
 # Project Dependencies
 
-share-the-food/Gemfile
+A list of all the project's dependencies can be found in the [Gemfile](https://github.com/addisonmartin/share-the-food/blob/master/Gemfile). Dependencies are split by the environment. 
+
+In the Gemfile, all versions are manually specified. Furthermore, the latest release number is left to zero and the autoupgrade feature of bundler is used. Each dependcy is followed by its version specification of the form:
+```
+'~> X.X.0'
+```
 
 # Database
 
