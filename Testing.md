@@ -105,6 +105,18 @@ rails_best_practices -f html .
 
 The results will output in share-the-food/rails_best_practices_output.html
 
+# Performance Test
+
+## Fasterer
+
+Navigate to the project's root folder.
+
+```
+cd share-the-food/
+```
+
+Run the fasterer tool. It will output any suggests to speed up Ruby code.
+
 ## Finding Database Indexes to Speed up Performance
 
 Navigate to the project's root folder.
