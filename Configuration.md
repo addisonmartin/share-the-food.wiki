@@ -45,6 +45,10 @@ share-the-food/config/routes.rb
 
 rails routes
 
+# User Authorization
+
+cancancan model/ability.rb
+
 # Travis CI
 
 share-the-food/.travis.yml
