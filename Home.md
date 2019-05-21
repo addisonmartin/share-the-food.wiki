@@ -13,4 +13,5 @@ Dashboards:
 * [Cloudinary Console](https://cloudinary.com/console)
 * [Heroku Dashboard](https://dashboard.heroku.com/apps/share-the-food)
 * [LogDNA Realtime Logging](https://app.logdna.com)
+* [New Relic Performance Monitoring](https://rpm.newrelic.com/accounts/2348934/applications/305079240)
 
