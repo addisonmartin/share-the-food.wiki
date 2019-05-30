@@ -1,4 +1,5 @@
-This sections provides a general overview of the motivations behind this project, as well as an overview of this solution.
+This section provides a general overview of the motivations behind this project, as well as an overview of this solution.
+
 [**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
 
 # The Problem - Food Waste and Insecurity
