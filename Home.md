@@ -15,3 +15,4 @@ Dashboards:
 * [LogDNA Realtime Logging](https://app.logdna.com)
 * [New Relic Performance Monitoring](https://rpm.newrelic.com/accounts/2348934/applications/305079240)
 
+*This repository does not include the commits or legacy work that existed from the previous two repositories. This project has seen many iterations.
