@@ -1,6 +1,6 @@
 [**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
 
-# The Problem
+# The Problem - Food Waste and Insecurity
 Every year in America, between 30-40% of the food supply ends up as food waste. Food waste represents the single largest component entering local landfills. [1](https://www.usda.gov/oce/foodwaste/faqs.htm) Also every year in America, 40 million people, almost 12% of households, experience food insecurity. A food insecure household is defined as: "uncertain of having, or unable to acquire, enough food to meet the needs of all their members because they had insufficient money or other resources for food". [2](https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics.aspx)
 
 # This Solution
