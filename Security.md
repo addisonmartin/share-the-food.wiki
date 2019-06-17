@@ -2,6 +2,9 @@ This section provides an overview of some of the security tools used in the proj
 
 [**If you encounter any errors with this wiki, or the project in general, please submit a new issue!**](https://github.com/addisonmartin/share-the-food/issues/new)
 
+# HTTPS
+
+All connections are made using HTTPS. Any HTTP requests are rerouted to be HTTPS.
 
 # Bundler Audit
 Navigate to the project's root folder.
