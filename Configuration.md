@@ -16,9 +16,13 @@ Environment specific configuration is handled in share-the-food/environments/dev
 
 # Environment Variables
 
-Certain environment variables are not stored directly in source code or files tracked by Git. Instead, the dotenv Gem is used. Environment variables are stored locally in share-the-food/.env. 
+Certain, sensitive environment variables are stored encrypted. The decryption key is master.key, which is not tracked by Git. You can edit the credentials from your terminal.
 
-For Travis CI and Heroku, their web GUI is used to manually configure environment variables.
+```
+rails credentials:edit
+```
+
+For Heroku, the master.key's value must be supplied as an en environment variable directly, because the file isn't tracked by git.
 
 # Project Dependencies
 
@@ -35,37 +39,43 @@ In the Gemfile, all versions are manually specified, exact for the minor version
 
 ## PostgreSQL
 
-share-the-food/config/database.yml
+Database configuration lives in share-the-food/config/database.yml.
+Three databases are defined for each environment: development, test, and production.
 
 ## Active Storage (Images)
 
+Images are stored on Cloudinary. See the production database's config.
+
 # Routes
 
-share-the-food/config/routes.rb
+All of the web routes can be found in: share-the-food/config/routes.rb
 
+Alternatively, you can view the routes with a command.
+
+```
 rails routes
+```
 
 # User Authorization
 
-cancancan model/ability.rb
+User roles are handled with the cancancan gem.
+User roles are defined in: share-the-food/app/model/ability.rb.
 
 # Travis CI
 
-share-the-food/.travis.yml
+Travis CI configuration can be found in: share-the-food/.travis.yml
 
 # Web Server (Puma)
 
 share-the-food/config/puma.rb
 
-# Heroku (Procfile)
+# Foreman (Procfile)
 
 share-the-food/Procfile
 
-Whatever is in the config/environments/* files...
-
 # Rubocop
 
-share-the-food/.rubocop.yml
+The Ruby style guidelines configuration can be found at: share-the-food/.rubocop.yml
 
 # Sonarqube
 
