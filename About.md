@@ -9,6 +9,8 @@ Every year in America, between 30-40% of the food supply ends up as food waste. 
 
 Share the Food aims to connect producers of food waste, with anyone who wants or needs food. Visit [the website](https://www.sharethefood.net), and you can view nearby food donations as pins on a map or items in a list. Each donation has a location, allergen information for the 8 most common food allergens, and the option for one or many photos. In order to upload a donation, you must first create a free account. This is to ensure accountability with donations. Users can view their current active donations, as well as all past donations.
 
-# Frequently Asked Questions (FAQ)
+# Future Work
 
-*COMING SOON*
+* Business accounts. To accept donations or for donating.
+* Aggregate other services on the map (food banks, etc.)
+* Mobile Applications.
