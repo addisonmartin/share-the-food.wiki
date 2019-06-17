@@ -6,6 +6,10 @@ This section provides an overview of some of the security tools used in the proj
 
 All connections are made using HTTPS. Any HTTP requests are rerouted to be HTTPS.
 
+# User Passwords
+
+User's passwords are both hashed and salted.
+
 # Bundler Audit
 Navigate to the project's root folder.
 
